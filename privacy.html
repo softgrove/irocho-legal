@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>伝統色帖 — プライバシーポリシー</title>
+<style>
+  :root { --ink:#1B1B1B; --sub:#55524B; --accent:#C3272B; --bg:#F4F1E8; --card:#fff; --hair:#D8D3C4; }
+  *{box-sizing:border-box;} body{margin:0;background:var(--bg);color:var(--ink);
+    font:16px/1.8 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Mincho ProN",sans-serif;}
+  .wrap{max-width:720px;margin:0 auto;padding:48px 16px 80px;}
+  .brand{color:var(--accent);font-weight:700;} h1{font-size:1.8rem;margin:.2em 0 .1em;}
+  h2{font-size:1.1rem;margin:2em 0 .4em;} .meta{color:var(--sub);font-size:.9rem;margin-bottom:1.6em;}
+  .summary{background:var(--card);border:1px solid var(--hair);border-radius:12px;padding:18px 20px;margin:1.5em 0;}
+  a{color:var(--accent);} .foot{margin-top:2.5em;padding-top:1.2em;border-top:1px solid var(--hair);color:var(--sub);font-size:.85rem;} ul{padding-left:1.2em;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="brand">伝統色帖</p>
+  <h1>プライバシーポリシー</h1>
+  <!-- CHECK: 公開日に日付を入れる。 -->
+  <p class="meta">施行日: [公開日] · 最終更新: [公開日]</p>
+
+  <div class="summary">
+    <strong>作った配色は、お使いの端末の中だけに保存されます。</strong>配色・色の名前・色の値が提供者に送られることはありません。
+    本アプリは、提供者が運営するサーバーへ匿名の利用状況のイベントを送ります。アカウント登録、広告、第三者による追跡はありません。
+  </div>
+
+  <h2>提供者</h2>
+  <p>伝統色帖（英語名 Irocho。以下「本アプリ」）は、日本の個人開発者 <strong>Softgrove</strong> が提供しています。
+  連絡先: <a href="mailto:softgrove@duck.com">softgrove@duck.com</a></p>
+
+  <h2>端末の中に保存するもの</h2>
+  <p>利用者が作った配色（選んだ色と名前）は、本アプリ専用の保存場所に端末の中だけで保存します。評価の依頼を出した回数と日付も端末の中だけに保存します。
+  端末のバックアップ（iCloud やパソコン）に含まれるかは、利用者のバックアップの設定によります。バックアップは Apple が扱うもので、提供者には届きません。</p>
+  <p>本アプリを削除すると、端末の中のデータも消えます。作った配色はアプリの中でいつでも削除できます。</p>
+
+  <h2>写真ライブラリ</h2>
+  <p>色カードの共有で「画像を保存」を選んだときだけ、写真ライブラリへの追加の許可を求め、色カードの画像を1枚追加します。
+  本アプリは写真ライブラリの写真を読み取りません。</p>
+
+  <h2>匿名の利用状況の計測</h2>
+  <p>本アプリは、起動、配色の保存、配色の詳細を開いたこと、Pro の機能に触れたこと、Pro の案内の表示、購入に関わる操作（購入の開始・完了・失敗・復元）、App Store の評価の依頼について、イベントを送ります。</p>
+  <p>1回の送信に含まれるのは、アプリの識別子（<code>a</code>）、アプリの版（<code>v</code>）、ランダムなインストール識別子（<code>d</code>）、イベント名（<code>e</code>）、時刻（<code>t</code>）、購入の環境が Apple のテスト環境かどうか（<code>sb</code>）、小さな属性（<code>p</code>）です。
+  属性に入るのは、固定の内部の名前（Pro の案内をどこから開いたか、購入が失敗した固定の理由など）、App Store の商品識別子、そのアプリの起動中の購入の試行回数、おおまかな経過時間の範囲（例「2〜10秒」）だけです。
+  <strong>色の名前・配色の名前・色の値（HEX・RGB）や、利用者が入力したものは含まれません。</strong></p>
+  <p>インストール識別子は端末の中でランダムに作る UUID です。氏名・メールアドレス・アカウント・広告識別子（IDFA）・端末識別子（IDFV）とは結びつきません。本アプリは IDFA と IDFV を読みません。開発用のビルドからは送りません。</p>
+  <p>このイベントは、どの機能が使われ、どこで使うのをやめたかを知って本アプリを良くするためだけに使います。広告や追跡には使いません。</p>
+  <!-- CHECK: 次の段落は Pinweave／Stairline の方針から引き継いだ内容。公開前に今の sg-events の Worker のコードと照らし合わせる。 -->
+  <p>送り先のサーバーは Cloudflare, Inc. の基盤の上で動いています。Worker は送信元の IP アドレス、User-Agent、送られた本文そのもの、正確な時刻、インストール識別子そのものを保存しません。
+  保存するのは日ごとの集計と、日付とアプリ識別子で毎日変わるソルトを使ったインストール識別子の HMAC-SHA-256 のハッシュだけです。Cloudflare はサービスの提供と保護のために通信のメタデータを扱うことがあります。</p>
+
+  <h2>購入と支払い</h2>
+  <p>伝統色帖Pro は、<strong>Apple</strong> が App Store で販売・処理する買い切りの購入です。提供者は支払いの情報を受け取らず、保存もしません。購入したかどうかは、Apple の StoreKit で端末の中で確かめます。</p>
+
+  <h2>返金の審査のための購入情報の共有（任意）</h2>
+  <p>設定の「返金の審査のために購入状況を Apple と共有する」をオンにすると、本アプリは伝統色帖Pro の購入についての <strong>Apple の署名付きの取引情報</strong>と、同意の値を、提供者が運営するサーバーへ送ります。
+  サーバーは Apple の署名を確かめ、Apple の元の取引識別子ごとに同意の値を記録します。</p>
+  <p>この情報は、Apple から返金の申し込みについて問い合わせがあった時に、購入した機能を届けたかどうかを Apple に伝えるためだけに使います。購入の状況を伝える相手は Apple だけです。カードの情報や配色の中身は受け取りません。</p>
+  <p>この共有は<strong>任意で、初めはオフ</strong>です。設定をオフにすれば、いつでも同意を取り消せます。その時は取り消した値をサーバーへ送り、以後の返金の審査では購入の状況を共有しません。</p>
+
+  <h2>共有</h2>
+  <p>色カード・テキスト・CSS の共有には、iOS 標準の共有シートを使います。共有先は利用者が選び、提供者には何も送られません。</p>
+
+  <h2>通信</h2>
+  <p>色や配色を見る・コピーする・作る機能は、通信なしで使えます。通信できる時は、上の匿名のイベントを提供者のサーバーへ送ることがあります。返金の審査の共有をオンにした時は、上の取引情報と同意の値も送ります。購入と購入の復元では、Apple のシステムが App Store と通信します。</p>
+
+  <h2>第三者</h2>
+  <p>本アプリには第三者の解析ツールや広告の部品は入っていません。Cloudflare, Inc. は、上の匿名のイベントと任意の購入の同意の受け口とその記録の置き場所としてだけ使います。この情報を売ったり、第三者が自分の目的で使えるように渡したり、広告や、アプリやサイトをまたいだ追跡に使ったりはしません。</p>
+
+  <h2>子ども</h2>
+  <p>本アプリは13歳未満（またはお住まいの地域の最低年齢未満）の子どもを対象にしていません。子どもの個人の情報を知りながら集めることはありません。</p>
+
+  <h2>EU・EEA・英国の利用者へ（GDPR）</h2>
+  <!-- CHECK: 管理者の氏名と住所は Pinweave／Stairline の方針から写した。今も正しいか公開前に確かめる。英語版のページを置くかも公開前に決める（アプリは英語でも表示する）。 -->
+  <p><strong>管理者.</strong> Ryosuke Igarashi（Softgrove）、〒150-0043 東京都渋谷区道玄坂1-10-8 渋谷道玄坂東急ビル2F-C。連絡先: <a href="mailto:softgrove@duck.com">softgrove@duck.com</a></p>
+  <p><strong>目的と法的根拠.</strong> 匿名の利用状況のイベントは、機能の使われ方を集計して本アプリを良くするため、提供者の正当な利益（GDPR 第6条1項(f)）に基づいて扱います。任意の購入の共有は、利用者の同意（同(a)）に基づいて扱い、アプリの中でいつでも取り消せます。端末の中の配色は提供者に送られません。</p>
+  <p><strong>受け取る者と国外への移転.</strong> Cloudflare, Inc. が基盤の提供者として扱います。Apple は返金の審査のためだけに購入の状況を受け取ります。EU・EEA・英国の外（米国を含む）への移転があり、欧州委員会の標準契約条項などの保護措置を使います。</p>
+  <!-- CHECK: 保存期間の記述は Pinweave／Stairline から引き継いだ。Worker のコードと照らし合わせる。 -->
+  <p><strong>保存期間.</strong> 送られたイベントそのものは保存しません。日ごとの集計と日ごとのハッシュは、人を特定するための形ではない形で残り、今のサーバーのコードには自動で消す期間がありません。購入の共有では、取引識別子と今の同意の値を保存し、署名付きの取引情報そのものは保存しません。</p>
+  <p><strong>利用者の権利.</strong> 法律の範囲で、アクセス・訂正・削除・制限・異議・持ち運びを <a href="mailto:softgrove@duck.com">softgrove@duck.com</a> へ求められます。インストール識別子は身元と結びつかず、サーバーはそのものを残さないため、記録を利用者と結びつけられないことがあります。お住まいの国の監督機関に申し立てることもできます。</p>
+
+  <h2>変更</h2>
+  <p>この方針を変えるときは、このページに新しい最終更新日とともに掲載します。</p>
+
+  <h2>連絡先</h2>
+  <p><a href="mailto:softgrove@duck.com">softgrove@duck.com</a></p>
+
+  <p class="foot"><a href="terms.html">利用規約</a></p>
+</div>
+</body>
+</html>
